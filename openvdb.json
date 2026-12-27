@@ -34,7 +34,9 @@
         "mm_solver_1.0.15",
         "mm_solver_1.0.17",
         "mm_solver_minimal_1.0.9",
-        "mm_solver_1.0.18"
+        "mm_solver_minimal_1.0.10",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.20"
     ],
     "patents": {
         "status": "royalty-free",
